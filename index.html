@@ -548,11 +548,166 @@ const projectDetails = {
       "- Societal Factors (Includes factors such as health care access and community behavior)."
       ],
    
-    results: [
-      "Results between anti-LGBTQ+ legislation and suicidal ideation showed a statistically weak and insignificant relationship, with an R² value of 0.07 and a p-value of 0.0603.",
-      "The multiple linear regression models identified several variables that had a significant relationship with suicidal ideation. These variables include depression, discrimination, suicide attempts, and community acceptance.",
-      "The societal model performed best among the multiple linear regression models, with about 55% of the model variation explained by the variables in the model."   
-    ],
+   results: [
+    `<h3>Regression Model Results</h3>
+
+    <p>The table below compares the regression coefficients, standard
+    errors, statistical significance, and overall performance of the
+    four linear regression models used to examine suicidal ideation
+    among LGBTQ+ youth.</p>
+
+    <div class="stats-table-container">
+      <table class="stats-table regression-table">
+        <thead>
+          <tr>
+            <th>Variable</th>
+            <th>Simple Model</th>
+            <th>General Model</th>
+            <th>Political Model</th>
+            <th>Societal Model</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="variable-category">
+            <td colspan="5">Independent Variables</td>
+          </tr>
+          <tr>
+            <td>Bills Introduced per 1M</td>
+            <td>B = 0.318<br>SE = 0.166<br>p = 0.0603</td>
+            <td>B = -0.071<br>SE = 0.135<br>p = 0.600</td>
+            <td>B = 0.147<br>SE = 0.181<br>p = 0.419</td>
+            <td>N/A</td>
+          </tr>
+          <tr>
+            <td>Bills Passed per 1M</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>B = -0.932<br>SE = 1.148<br>p = 0.421</td>
+            <td>N/A</td>
+          </tr>
+          <tr>
+            <td>Suicide Attempts (%)</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td class="significant">
+              B = 1.038<br>SE = 0.190<br>p = 1.81e-06
+            </td>
+          </tr>
+          <tr>
+            <td>Depression (%)</td>
+            <td>N/A</td>
+            <td class="significant">
+              B = 0.4095<br>SE = 0.123<br>p = 0.002
+            </td>
+            <td>N/A</td>
+            <td class="significant">
+              B = 0.245<br>SE = 0.115<br>p = 0.039
+            </td>
+          </tr>
+          <tr>
+            <td>Access to Mental Health Care (%)</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td class="significant">
+              B = 0.245<br>SE = 0.101<br>p = 0.017
+            </td>
+          </tr>
+          <tr>
+            <td>Harmed by Others (%)</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>B = 0.112<br>SE = 0.118<br>p = 0.349</td>
+            <td>N/A</td>
+          </tr>
+          <tr>
+            <td>Discrimination (%)</td>
+            <td>N/A</td>
+            <td class="significant">
+              B = 0.310<br>SE = 0.140<br>p = 0.032
+            </td>
+            <td class="significant">
+              B = 0.480<br>SE = 0.161<br>p = 0.005
+            </td>
+            <td>N/A</td>
+          </tr>
+          <tr>
+            <td>Conversion Therapy (%)</td>
+            <td>N/A</td>
+            <td>N/A</td>
+            <td>B = 0.371<br>SE = 0.402<br>p = 0.362</td>
+            <td>N/A</td>
+          </tr>
+          <tr>
+            <td>Accepting Community (%)</td>
+            <td>N/A</td>
+            <td class="significant">
+              B = 0.180<br>SE = 0.063<br>p = 0.006
+            </td>
+            <td>N/A</td>
+            <td class="significant">
+              B = -0.079<br>SE = 0.0364<br>p = 0.035
+            </td>
+          </tr>
+          <tr>
+            <td>Trump 2024 Margin (%)</td>
+            <td>N/A</td>
+            <td class="significant">
+              B = 0.221<br>SE = 0.061<br>p = 0.001
+            </td>
+            <td>B = 0.054<br>SE = 0.042<br>p = 0.211</td>
+            <td>N/A</td>
+          </tr>
+          <tr class="variable-category">
+            <td colspan="5">Model Performance</td>
+          </tr>
+          <tr>
+            <td>F-statistic</td>
+            <td>3.70</td>
+            <td>12.03</td>
+            <td>6.69</td>
+            <td>15.32</td>
+          </tr>
+          <tr>
+            <td>Model p-value</td>
+            <td>0.06033</td>
+            <td class="significant">2.00e-07</td>
+            <td class="significant">4.408e-05</td>
+            <td class="significant">4.92e-08</td>
+          </tr>
+          <tr>
+            <td>R&sup2;</td>
+            <td>0.070</td>
+            <td>0.572</td>
+            <td>0.477</td>
+            <td>0.571</td>
+          </tr>
+          <tr>
+            <td>Adjusted R&sup2;</td>
+            <td>0.051</td>
+            <td>0.525</td>
+            <td>0.406</td>
+            <td>0.534</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="stats-table-caption">
+      Table 2. Comparison of linear regression model results.
+      The dependent variable for all models is suicide ideation (%).
+      B = regression coefficient; SE = standard error;
+      p = p-value; N/A = variable not included in the model.
+      Green cells indicate statistical significance (p &lt; 0.05).
+    </p>`,
+
+    "Results between anti-LGBTQ+ legislation and suicidal ideation showed a weak and statistically insignificant relationship, with an R² value of 0.07 and a p-value of 0.0603.",
+
+    "The multiple linear regression models identified several variables that had a significant relationship with suicidal ideation. These variables include depression, discrimination, suicide attempts, and community acceptance.",
+
+    "The societal model performed best based on adjusted R², explaining approximately 57.1% of the variation in suicidal ideation, with an adjusted R² of 0.534."
+  ],
 
     conclusion: [
       "This study highlights the importance of social and mental health factors in suicidal ideation among LGBTQ+ youth while acknowledging the influence of political conditions."
