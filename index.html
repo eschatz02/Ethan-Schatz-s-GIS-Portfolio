@@ -949,7 +949,72 @@ const projectDetails = {
     methodology: [
       "Data from the U.S. Census Bureau's last three censuses were manually joined to a municipal boundary shapefile from the Utah Geospatial Resource Center (UGRC) in ArcGIS Pro.",
       "Using Python, a linear regression model was created to model historical population trends and forecast total population and growth rates through 2030.",
-      "The model was validated using five-fold cross-validation, yielding a mean R² of approximately 0.919."
+      "The model was validated using five-fold cross-validation, yielding a mean R² of approximately 0.919.",
+      `<h3>Descriptive Statistics</h3>
+
+      <p>The table below summarizes the historical population
+      variables used in the linear regression models.</p>
+
+      <div class="stats-table-container">
+        <table class="stats-table">
+          <thead>
+            <tr>
+              <th>Variable</th>
+              <th>Mean</th>
+              <th>SD</th>
+              <th>Median</th>
+              <th>Min</th>
+              <th>Max</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr class="variable-category">
+              <td colspan="6">Independent Variables</td>
+            </tr>
+
+            <tr>
+              <td>2000 Population</td>
+              <td>15,491.68</td>
+              <td>25,410.84</td>
+              <td>5,809</td>
+              <td>150</td>
+              <td>105,166</td>
+            </tr>
+
+            <tr>
+              <td>2010 Population</td>
+              <td>22,182.64</td>
+              <td>27,361.87</td>
+              <td>10,070</td>
+              <td>139</td>
+              <td>112,488</td>
+            </tr>
+
+            <tr class="variable-category">
+              <td colspan="6">Dependent Variable</td>
+            </tr>
+
+            <tr>
+              <td>2020 Population</td>
+              <td>28,627.56</td>
+              <td>30,082.28</td>
+              <td>17,014</td>
+              <td>427</td>
+              <td>115,162</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="stats-table-caption">
+        Table 1. Descriptive statistics for the population variables
+        used in the linear regression analysis.
+        SD = standard deviation.
+        Variable classifications reflect the cross-validation model.
+        Census year is excluded because it serves as a fixed
+        temporal predictor in the population forecasting models.
+      </p>`      
     ],
 
     results: [
