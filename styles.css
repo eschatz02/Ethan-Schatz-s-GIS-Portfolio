@@ -675,6 +675,97 @@ header h1 {
     padding: 5px 25px 15px;
 }
 
+/* ---------- STATISTICAL TABLES ---------- */
+
+.stats-table-container {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 20px 0 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.stats-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    background: #ffffff;
+    color: var(--text-main);
+}
+
+.stats-table th {
+    background: var(--earth-green);
+    color: white;
+    padding: 12px 14px;
+    text-align: right;
+    font-weight: 600;
+}
+
+.stats-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border-soft);
+    text-align: right;
+}
+
+.stats-table th:first-child,
+.stats-table td:first-child {
+    text-align: left;
+}
+
+.stats-table tbody tr:nth-child(even) {
+    background: var(--bg-soft);
+}
+
+.stats-table tbody tr:hover {
+    background: #ebebe5;
+}
+
+.stats-table .variable-category td {
+    background: #e3ebe5;
+    color: var(--earth-green);
+    font-weight: 700;
+    text-align: left;
+}
+
+#projectDetailSection .stats-table-caption {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-style: italic;
+    line-height: 1.6;
+    margin: 10px 0 25px;
+}
+
+/* ---------- REGRESSION MODEL RESULTS TABLE ---------- */
+
+.regression-table {
+    min-width: 750px;
+}
+
+.regression-table th:not(:first-child),
+.regression-table td:not(:first-child) {
+    text-align: center;
+}
+
+.regression-table td {
+    vertical-align: middle;
+    line-height: 1.6;
+}
+
+.regression-table th:first-child {
+    width: 28%;
+}
+
+.regression-table td.significant {
+    background-color: #e3ebe5;
+    color: var(--earth-green);
+    font-weight: 600;
+}
+
+.regression-table .variable-category td {
+    text-align: left;
+}
+
 /* ---------- BACK TO PROJECTS BUTTON ---------- */
 
 #backToProjects {
