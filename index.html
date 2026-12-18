@@ -540,13 +540,139 @@ const projectDetails = {
       "A state's partisan lean was inferred by looking at the AP's 2024 presidential election results."
     ],
     
-    methodology: [
-      "A correlation analysis and a simple regression model were created to test if there was a correlation between suicidal ideation and discriminatory bills.", 
-      "Three multiple linear regression models were created to test if the following factors affect suicidal ideation.",
-      "- General Factors",
-      "- Political Factors (including bills and discrimination tied to political environment).",
-      "- Societal Factors (Includes factors such as health care access and community behavior)."
-      ],
+   methodology: [
+  "A correlation analysis and a simple regression model were created to test if there was a correlation between suicidal ideation and discriminatory bills.",
+
+  "Three multiple linear regression models were created to test if the following factors affect suicidal ideation.",
+
+  "- General Factors",
+
+  "- Political Factors (including bills and discrimination tied to political environment).",
+
+  "- Societal Factors (Includes factors such as health care access and community behavior).",
+
+  `<h3>Descriptive Statistics</h3>
+
+  <p>The table below summarizes the distribution, central tendency,
+  and variability of the dependent and independent variables used
+  in the regression models.</p>
+
+  <div class="stats-table-container">
+    <table class="stats-table">
+      <thead>
+        <tr>
+          <th>Variable</th>
+          <th>Mean</th>
+          <th>SD</th>
+          <th>Median</th>
+          <th>Min</th>
+          <th>Max</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="variable-category">
+          <td colspan="6">Dependent Variable</td>
+        </tr>
+        <tr>
+          <td>Suicide Ideation (%)</td>
+          <td>39.196</td>
+          <td>5.717</td>
+          <td>39.000</td>
+          <td>15.000</td>
+          <td>56.000</td>
+        </tr>
+        <tr class="variable-category">
+          <td colspan="6">Independent Variables</td>
+        </tr>
+        <tr>
+          <td>Bills Introduced per 1M</td>
+          <td>3.369</td>
+          <td>4.759</td>
+          <td>1.081</td>
+          <td>0.000</td>
+          <td>20.421</td>
+        </tr>
+        <tr>
+          <td>Bills Passed per 1M</td>
+          <td>0.315</td>
+          <td>0.735</td>
+          <td>0.000</td>
+          <td>0.000</td>
+          <td>3.404</td>
+        </tr>
+        <tr>
+          <td>Suicide Attempts (%)</td>
+          <td>11.686</td>
+          <td>3.153</td>
+          <td>12.000</td>
+          <td>0.000</td>
+          <td>20.000</td>
+        </tr>
+        <tr>
+          <td>Depression (%)</td>
+          <td>53.294</td>
+          <td>5.277</td>
+          <td>53.000</td>
+          <td>39.000</td>
+          <td>70.000</td>
+        </tr>
+        <tr>
+          <td>Access to Mental Health Care (%)</td>
+          <td>50.843</td>
+          <td>6.754</td>
+          <td>52.000</td>
+          <td>34.000</td>
+          <td>69.000</td>
+        </tr>
+        <tr>
+          <td>Harmed by Others (%)</td>
+          <td>23.157</td>
+          <td>5.968</td>
+          <td>23.000</td>
+          <td>7.000</td>
+          <td>50.000</td>
+        </tr>
+        <tr>
+          <td>Discrimination (%)</td>
+          <td>60.078</td>
+          <td>5.172</td>
+          <td>61.000</td>
+          <td>41.000</td>
+          <td>71.000</td>
+        </tr>
+        <tr>
+          <td>Conversion Therapy (%)</td>
+          <td>5.412</td>
+          <td>1.899</td>
+          <td>5.000</td>
+          <td>2.000</td>
+          <td>12.000</td>
+        </tr>
+        <tr>
+          <td>Accepting Community (%)</td>
+          <td>61.451</td>
+          <td>20.549</td>
+          <td>65.000</td>
+          <td>21.000</td>
+          <td>97.000</td>
+        </tr>
+        <tr>
+          <td>Trump 2024 Margin (%)</td>
+          <td>4.745</td>
+          <td>23.276</td>
+          <td>3.210</td>
+          <td>-83.810</td>
+          <td>45.760</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="stats-table-caption">
+    Table 1. Descriptive statistics for the dependent and
+    independent variables. SD = standard deviation.
+  </p>`
+],
    
    results: [
     `<h3>Regression Model Results</h3>
