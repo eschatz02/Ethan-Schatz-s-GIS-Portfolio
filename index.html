@@ -1133,20 +1133,34 @@ function setParagraphs(elementId, paragraphs) {
 
   const container = document.getElementById(elementId);
 
+  if (!container) return;
+
   container.replaceChildren();
 
   (paragraphs || []).forEach(paragraph => {
 
-    if (!paragraph || !paragraph.trim()) return;
+    if (typeof paragraph !== "string" || !paragraph.trim()) return;
 
-    const p = document.createElement("p");
-    p.textContent = paragraph;
+    // Render HTML content, including statistical tables.
+    if (paragraph.trim().startsWith("<")) {
 
-    container.appendChild(p);
+      const wrapper = document.createElement("div");
+      wrapper.innerHTML = paragraph;
+      container.appendChild(wrapper);
+
+    } else {
+
+      // Render regular written paragraphs.
+      const p = document.createElement("p");
+      p.textContent = paragraph;
+      container.appendChild(p);
+
+    }
   });
 }
 
 function setOptionalSection(sectionId, contentId, paragraphs) {
+
   const section = document.getElementById(sectionId);
 
   const validParagraphs = (paragraphs || []).filter(
