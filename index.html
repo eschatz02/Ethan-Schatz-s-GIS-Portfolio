@@ -599,94 +599,94 @@ const projectDetails = {
         </tr>
         <tr>
           <td>Suicide Ideation (%)</td>
-          <td>39.196</td>
-          <td>5.717</td>
-          <td>39.000</td>
-          <td>15.000</td>
-          <td>56.000</td>
+          <td>39.20</td>
+          <td>5.72</td>
+          <td>39.00</td>
+          <td>15.00</td>
+          <td>56.00</td>
         </tr>
         <tr class="variable-category">
           <td colspan="6">Independent Variables</td>
         </tr>
         <tr>
           <td>Bills Introduced per 1M</td>
-          <td>3.369</td>
-          <td>4.759</td>
-          <td>1.081</td>
-          <td>0.000</td>
-          <td>20.421</td>
+          <td>3.37</td>
+          <td>4.76</td>
+          <td>1.08</td>
+          <td>0.00</td>
+          <td>20.42</td>
         </tr>
         <tr>
           <td>Bills Passed per 1M</td>
-          <td>0.315</td>
-          <td>0.735</td>
-          <td>0.000</td>
-          <td>0.000</td>
-          <td>3.404</td>
+          <td>0.32</td>
+          <td>0.74</td>
+          <td>0.00</td>
+          <td>0.00</td>
+          <td>3.40</td>
         </tr>
         <tr>
           <td>Suicide Attempts (%)</td>
-          <td>11.686</td>
-          <td>3.153</td>
-          <td>12.000</td>
-          <td>0.000</td>
-          <td>20.000</td>
+          <td>11.69</td>
+          <td>3.15</td>
+          <td>12.00</td>
+          <td>0.00</td>
+          <td>20.00</td>
         </tr>
         <tr>
           <td>Depression (%)</td>
-          <td>53.294</td>
-          <td>5.277</td>
-          <td>53.000</td>
-          <td>39.000</td>
-          <td>70.000</td>
+          <td>53.29</td>
+          <td>5.28</td>
+          <td>53.00</td>
+          <td>39.00</td>
+          <td>70.00</td>
         </tr>
         <tr>
           <td>Access to Mental Health Care (%)</td>
-          <td>50.843</td>
-          <td>6.754</td>
-          <td>52.000</td>
-          <td>34.000</td>
-          <td>69.000</td>
+          <td>50.84</td>
+          <td>6.75</td>
+          <td>52.00</td>
+          <td>34.00</td>
+          <td>69.00</td>
         </tr>
         <tr>
           <td>Harmed by Others (%)</td>
-          <td>23.157</td>
-          <td>5.968</td>
-          <td>23.000</td>
-          <td>7.000</td>
-          <td>50.000</td>
+          <td>23.16</td>
+          <td>5.97</td>
+          <td>23.00</td>
+          <td>7.00</td>
+          <td>50.00</td>
         </tr>
         <tr>
           <td>Discrimination (%)</td>
-          <td>60.078</td>
-          <td>5.172</td>
-          <td>61.000</td>
-          <td>41.000</td>
-          <td>71.000</td>
+          <td>60.08</td>
+          <td>5.17</td>
+          <td>61.00</td>
+          <td>41.00</td>
+          <td>71.00</td>
         </tr>
         <tr>
           <td>Conversion Therapy (%)</td>
-          <td>5.412</td>
-          <td>1.899</td>
-          <td>5.000</td>
-          <td>2.000</td>
-          <td>12.000</td>
+          <td>5.41</td>
+          <td>1.90</td>
+          <td>5.00</td>
+          <td>2.00</td>
+          <td>12.00</td>
         </tr>
         <tr>
           <td>Accepting Community (%)</td>
-          <td>61.451</td>
-          <td>20.549</td>
-          <td>65.000</td>
-          <td>21.000</td>
-          <td>97.000</td>
+          <td>61.45</td>
+          <td>20.55</td>
+          <td>65.00</td>
+          <td>21.00</td>
+          <td>97.00</td>
         </tr>
         <tr>
           <td>Trump 2024 Margin (%)</td>
-          <td>4.745</td>
-          <td>23.276</td>
-          <td>3.210</td>
-          <td>-83.810</td>
-          <td>45.760</td>
+          <td>4.75</td>
+          <td>23.28</td>
+          <td>3.21</td>
+          <td>-83.81</td>
+          <td>45.76</td>
         </tr>
       </tbody>
     </table>
@@ -927,7 +927,7 @@ const projectDetails = {
       "The database excluded water availability, terrain characteristics, and preexisting infrastructure.",
       "Accuracy was limited by using the nearest weather station.",
       "An error in filtering allowed federal parcels to be included in the database.",
-      "If recreated, satellite imagery would be replaced by a white basemap with hillshade, water features, and roads to make the data easier to interpret, retaining geographic context by helping explain why locations such as ski resorts may be unsuitable for development."
+      "If recreated, satellite imagery would be replaced by a white basemap with hillshade and a vector layer of water features and roads, making the data easier to interpret while retaining geographic context and helping explain why locations such as ski resorts may be unsuitable for development."
     ]
   },
 
@@ -950,7 +950,7 @@ const projectDetails = {
     methodology: [
       "Data were obtained from the U.S. Census Bureau and UGRC and cover the last 3 censuses, but UGRC didn't include censuses before 2000, and obtaining data before 1990 was logistically difficult. ",
       "Data from last three censuses were manually joined to a municipal boundary shapefile from the Utah Geospatial Resource Center (UGRC) in ArcGIS Pro.",
-      "Using Python, a linear regression model was created to model historical population trends and forecast total population and growth rates through 2030.",
+      "Using Python, a simple linear regression model was created to model historical population trends and forecast total population and growth rates through 2030. This was done by fitting a line of best fit to each municipality's population data from the 2000, 2010, and 2020 censuses, then extrapolating the trends to 2030.",
       "The model was validated using five-fold cross-validation, yielding a mean R² of approximately 0.919.",
       `<h3>Descriptive Statistics</h3>
 
