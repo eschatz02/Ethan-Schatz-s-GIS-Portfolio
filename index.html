@@ -268,12 +268,12 @@
       <div class="project-card">
         <div class="image-row">
           <img
-            src="2030 Growth Rates of Utah County Communities.png"
+            src="2030 Growth Rates of Utah County Municipalities (%).png"
             alt="Utah County Growth Rates"
             onclick="openModal(this.src)">
 
           <img
-            src="Forecasted 2030 Population of Utah County Communities.png"
+            src="2030 Population of Utah County Municipalities (%).png"
             alt="Utah County Population Forecast"
             onclick="openModal(this.src)">
         </div>
@@ -937,8 +937,8 @@ const projectDetails = {
     section: "utah-2025",
 
     images: [
-      "2030 Growth Rates of Utah County Communities.png",
-      "Forecasted 2030 Population of Utah County Communities.png" 
+      "2030 Growth Rates of Utah County Municipalities (%).png",
+      "2030 Population of Utah County Municipalities (%).png" 
     ],
     report: "6160 Report.pdf", 
 
@@ -947,9 +947,52 @@ const projectDetails = {
     ],
 
     methodology: [
-      "Data were obtained from the U.S. Census Bureau and UGRC and cover the last 3 censuses, but UGRC didn't include censuses before 2000, and obtaining data before 1990 was logistically difficult. ",
-      "Data from last three censuses were manually joined to a municipal boundary shapefile from the Utah Geospatial Resource Center (UGRC) in ArcGIS Pro.",
-      "Using Python, a simple linear regression model was created to model historical population trends and forecast total population and growth rates through 2030. This was done by fitting a line of best fit to each municipality's population data from the 2000, 2010, and 2020 censuses, then extrapolating the trends to 2030.",
+      "Data were obtained from the U.S. Census Bureau and UGRC and cover the last three censuses, but UGRC didn't include censuses before 2000, and obtaining data before 1990 was logistically difficult.",
+
+      "Data from the last three censuses were manually joined to a municipal boundary shapefile from the Utah Geospatial Resource Center (UGRC) in ArcGIS Pro.",
+
+      "Using Python's Scikit-learn library, a simple linear regression model was fitted for each municipality, with census year (2000, 2010, and 2020) as the independent variable and total population as the dependent variable.",
+
+      "The model used ordinary least squares to determine the slope and intercept by minimizing the sum of squared differences between observed and fitted population values. The resulting regression equation was extrapolated to forecast the population for 2030.",
+
+      `<h3>Linear Regression Equation</h3>
+
+      <div class="model-equation">
+        P̂(t) = β<sub>0</sub> + β<sub>1</sub>t
+      </div>
+
+      <div class="equation-description">
+        <strong>Where:</strong>
+        <ul>
+          <li>P̂(t) = Predicted municipal population</li>
+          <li>β<sub>0</sub> = Regression intercept</li>
+          <li>β<sub>1</sub> = Estimated annual population change</li>
+          <li>t = Census year</li>
+        </ul>
+      </div>`,
+
+      "The projected 2020–2030 population growth rate, reported as a cumulative (nonannualized) percentage change, was calculated by subtracting the observed 2020 population from the forecasted 2030 population, dividing by the observed 2020 population, and multiplying by 100.",
+
+      `<h3>Population Growth Rate Equation</h3>
+
+      <div class="model-equation">
+        G =
+        <span class="equation-fraction">
+          <span>P̂<sub>2030</sub> − P<sub>2020</sub></span>
+          <span>P<sub>2020</sub></span>
+        </span>
+        × 100
+      </div>
+
+      <div class="equation-description">
+        <strong>Where:</strong>
+        <ul>
+          <li>G = Projected population growth rate (%)</li>
+          <li>P̂<sub>2030</sub> = Forecasted 2030 population</li>
+          <li>P<sub>2020</sub> = Observed 2020 population</li>
+        </ul>
+      </div>`,
+      
       "The model was validated using five-fold cross-validation, yielding a mean R² of approximately 0.919.",
       `<h3>Descriptive Statistics</h3>
 
